@@ -1,10 +1,34 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/supersocks/dark.svg">
+  <img src=".github/supersocks/light.svg" alt="An ASCII chip with three rows of computing units" width="420">
+</picture>
+
 # Strix Halo Local LLM Benchmark (Vulkan RADV)
 
-[![Validate Benchmarks & Assets](https://github.com/iamsupersocks/strix-halo-llm-bench/actions/workflows/validate.yml/badge.svg)](https://github.com/iamsupersocks/strix-halo-llm-bench/actions/workflows/validate.yml)
-![Hardware](https://img.shields.io/badge/Hardware-AMD%20Strix%20Halo%2096%20GiB-ED1C24?style=flat-square)
-![Backend](https://img.shields.io/badge/Backend-Vulkan%20RADV%20(gfx1151)-58a6ff?style=flat-square)
-![Engine](https://img.shields.io/badge/Engine-llama.cpp-3fb950?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-8b949e?style=flat-square)
+**Compare three local language models on the same AMD Strix Halo machine.**
+
+Measured with llama.cpp and Vulkan RADV. Check French answers, long-context retrieval and coding tasks alongside throughput.
+
+<p>
+  <a href="https://github.com/iamsupersocks/strix-halo-llm-bench/actions/workflows/validate.yml"><img src="https://github.com/iamsupersocks/strix-halo-llm-bench/actions/workflows/validate.yml/badge.svg" alt="Validate benchmarks and assets"></a>
+  <a href="docs/STACK.md"><img src="https://img.shields.io/badge/Hardware-Strix%20Halo%2096%20GiB-bb3236?style=flat-square" alt="Hardware: Strix Halo 96 GiB"></a>
+  <a href="docs/STACK.md"><img src="https://img.shields.io/badge/Backend-Vulkan%20RADV-316899?style=flat-square" alt="Backend: Vulkan RADV"></a>
+  <a href="#full-inference--evaluation-stack"><img src="https://img.shields.io/badge/Engine-llama.cpp-297252?style=flat-square" alt="Engine: llama.cpp"></a>
+  <a href="#license"><img src="https://img.shields.io/badge/License-MIT-5d6e7c?style=flat-square" alt="License: MIT"></a>
+</p>
+
+<p><strong><a href="#executive-summary">Compare the measured results →</a></strong></p>
+
+<p>
+  <a href="docs/STACK.md">Hardware and software</a> ·
+  <a href="docs/METHODOLOGY.md">Methodology</a> ·
+  <a href="docs/QUALITATIVE_FR.md">French rubric</a> ·
+  <a href="#reproducing--verifying-the-suite">Reproduce the suite</a>
+</p>
+
+</div>
 
 Reproducible, same-host, same-day (**2026-12-18**) local LLM benchmarks on an **AMD Ryzen AI Max+ 395 / Radeon 8060S (`gfx1151`, 96 GiB unified memory)** running 100% pure **Vulkan (RADV)** under `llama.cpp`:
 
