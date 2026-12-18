@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" role="img" aria-label="Muse Glimmer 1.5 DFlash-2 Vulkan RADV Sweep">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+      .title { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .sub { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .axis { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #8b949e; }
+      .val { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e6edf3; }
+      .lbl { font: 600 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #c9d1d9; }
+      .lbl-best { font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #3fb950; }
+      .lbl-bad { font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #f85149; }
+      .grid { stroke: #21262d; stroke-width: 1; stroke-dasharray: 3,3; }
+      .cliff { stroke: #f85149; stroke-width: 1.5; stroke-dasharray: 5,4; }
+      .cliff-txt { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #f85149; }
+      .leg { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #c9d1d9; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="359" rx="12" class="bg"/>
+  <text x="28" y="34" class="title">Muse Glimmer 1.5 (30B Dense) — DFlash-2 Block Size Sweep on Vulkan RADV</text>
+  <text x="28" y="54" class="sub">AMD Ryzen AI Max+ 395 / Radeon 8060S (gfx1151) · Q4_K + DFlash-2 + Vision · 131K FP16 KV · llama.cpp b4db4ebf8</text>
+
+  <!-- Legend -->
+  <rect x="28" y="70" width="12" height="12" rx="3" fill="#58a6ff"/>
+  <text x="46" y="80" class="leg">Python Code Generation (tok/s)</text>
+  <rect x="255" y="70" width="12" height="12" rx="3" fill="#39d353"/>
+  <text x="273" y="80" class="leg">French Technical Prose (tok/s)</text>
+
+  <!-- Y grid: baseline y=292, top y=112 (180px = 45 tok/s => 4px per tok/s) -->
+  <line x1="62" y1="292" x2="830" y2="292" stroke="#30363d" stroke-width="1"/>
+  <line x1="62" y1="252" x2="830" y2="252" class="grid"/><text x="54" y="256" text-anchor="end" class="axis">10</text>
+  <line x1="62" y1="212" x2="830" y2="212" class="grid"/><text x="54" y="216" text-anchor="end" class="axis">20</text>
+  <line x1="62" y1="172" x2="830" y2="172" class="grid"/><text x="54" y="176" text-anchor="end" class="axis">30</text>
+  <line x1="62" y1="132" x2="830" y2="132" class="grid"/><text x="54" y="136" text-anchor="end" class="axis">40</text>
+  <text x="54" y="296" text-anchor="end" class="axis">0</text>
+
+  <!-- Cliff line between n=7 and n=9 -->
+  <line x1="598" y1="104" x2="598" y2="296" class="cliff"/>
+  <text x="606" y="118" class="cliff-txt">Vulkan M &gt; 8 shader cliff</text>
+
+  <!-- Bars: 7 groups centered at 115, 222, 329, 436, 543, 656, 766 -->
+  <!-- No DFlash: 13.6 / 13.7 -->
+  <rect x="87" y="237.6" width="26" height="54.4" rx="4" fill="#58a6ff"/>
+  <text x="100" y="231" text-anchor="middle" class="val">13.6</text>
+  <rect x="117" y="237.2" width="26" height="54.8" rx="4" fill="#39d353"/>
+  <text x="130" y="231" text-anchor="middle" class="val">13.7</text>
+  <text x="115" y="315" text-anchor="middle" class="lbl">No DFlash</text>
+  <text x="115" y="331" text-anchor="middle" class="sub">baseline</text>
+
+  <!-- n=4: 34.5 / 21.4 -->
+  <rect x="194" y="154.0" width="26" height="138.0" rx="4" fill="#58a6ff"/>
+  <text x="207" y="148" text-anchor="middle" class="val">34.5</text>
+  <rect x="224" y="206.4" width="26" height="85.6" rx="4" fill="#39d353"/>
+  <text x="237" y="200" text-anchor="middle" class="val">21.4</text>
+  <text x="222" y="315" text-anchor="middle" class="lbl">n=4</text>
+  <text x="222" y="331" text-anchor="middle" class="sub">batch=5</text>
+
+  <!-- n=5: 34.9 / 20.0 -->
+  <rect x="301" y="152.4" width="26" height="139.6" rx="4" fill="#58a6ff"/>
+  <text x="314" y="146" text-anchor="middle" class="val">34.9</text>
+  <rect x="331" y="212.0" width="26" height="80.0" rx="4" fill="#39d353"/>
+  <text x="344" y="206" text-anchor="middle" class="val">20.0</text>
+  <text x="329" y="315" text-anchor="middle" class="lbl">n=5</text>
+  <text x="329" y="331" text-anchor="middle" class="sub">batch=6</text>
+
+  <!-- n=6 BEST: 38.8 / 20.0 -->
+  <rect x="401" y="299" width="70" height="22" rx="5" fill="#1b4721"/>
+  <rect x="408" y="136.8" width="26" height="155.2" rx="4" fill="#58a6ff"/>
+  <text x="421" y="130" text-anchor="middle" class="val">38.8</text>
+  <rect x="438" y="212.0" width="26" height="80.0" rx="4" fill="#39d353"/>
+  <text x="451" y="206" text-anchor="middle" class="val">20.0</text>
+  <text x="436" y="314" text-anchor="middle" class="lbl-best">n=6 ★</text>
+  <text x="436" y="331" text-anchor="middle" class="sub">optimal</text>
+
+  <!-- n=7: 35.7 / 19.3 -->
+  <rect x="515" y="149.2" width="26" height="142.8" rx="4" fill="#58a6ff"/>
+  <text x="528" y="143" text-anchor="middle" class="val">35.7</text>
+  <rect x="545" y="214.8" width="26" height="77.2" rx="4" fill="#39d353"/>
+  <text x="558" y="209" text-anchor="middle" class="val">19.3</text>
+  <text x="543" y="315" text-anchor="middle" class="lbl">n=7</text>
+  <text x="543" y="331" text-anchor="middle" class="sub">batch=8</text>
+
+  <!-- n=9: 20.9 / 10.2 -->
+  <rect x="628" y="208.4" width="26" height="83.6" rx="4" fill="#58a6ff" opacity="0.65"/>
+  <text x="641" y="202" text-anchor="middle" class="val">20.9</text>
+  <rect x="658" y="251.2" width="26" height="40.8" rx="4" fill="#39d353" opacity="0.65"/>
+  <text x="671" y="245" text-anchor="middle" class="val">10.2</text>
+  <text x="656" y="315" text-anchor="middle" class="lbl-bad">n=9</text>
+  <text x="656" y="331" text-anchor="middle" class="sub">batch=10</text>
+
+  <!-- n=15 Meta default: 30.4 / 9.9 -->
+  <rect x="738" y="170.4" width="26" height="121.6" rx="4" fill="#58a6ff" opacity="0.65"/>
+  <text x="751" y="164" text-anchor="middle" class="val">30.4</text>
+  <rect x="768" y="252.4" width="26" height="39.6" rx="4" fill="#39d353" opacity="0.65"/>
+  <text x="781" y="246" text-anchor="middle" class="val">9.9</text>
+  <text x="766" y="315" text-anchor="middle" class="lbl-bad">n=15</text>
+  <text x="766" y="331" text-anchor="middle" class="sub">Meta default</text>
+</svg>

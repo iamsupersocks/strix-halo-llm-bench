@@ -1,0 +1,61 @@
+{
+  "model": "Mistral 5 Nano (NemoChonk-95B-A7B-Heretic MXFP4_MOE)",
+  "run_id": "heretic-r1",
+  "thinking_effort": "high",
+  "passed": 4,
+  "total_tasks": 4,
+  "total_seconds": 257.6,
+  "total_tool_calls": 25,
+  "total_turns": 21,
+  "total_output_tokens": 5242,
+  "tasks": [
+    {
+      "label": "heretic-r1",
+      "task": "t1-csv",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 26.3,
+      "tool_calls": 6,
+      "turns": 6,
+      "output_tokens": 604,
+      "errors": []
+    },
+    {
+      "label": "heretic-r1",
+      "task": "t2-slug",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 92.2,
+      "tool_calls": 5,
+      "turns": 4,
+      "output_tokens": 2490,
+      "errors": []
+    },
+    {
+      "label": "heretic-r1",
+      "task": "t3-logs",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 90.8,
+      "tool_calls": 5,
+      "turns": 5,
+      "output_tokens": 806,
+      "errors": []
+    },
+    {
+      "label": "heretic-r1",
+      "task": "t4-inventory",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 48.3,
+      "tool_calls": 9,
+      "turns": 6,
+      "output_tokens": 1342,
+      "errors": []
+    }
+  ]
+}

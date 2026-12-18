@@ -1,0 +1,20 @@
+{
+  "model": "meta-models/Muse-Glimmer-1.5-30B-GGUF (INT4 Q4_K 14.61 GiB + DFlash-2 1.75 GiB + mmproj 1.55 GiB = 17.91 GiB)",
+  "context_size": 131072,
+  "kv_cache": "f16",
+  "load_time_s": {"no_dflash": 10.5, "with_dflash2_and_vision": 14.0},
+  "gpu_memory_gib": {"idle_with_dflash2_and_vision": {"gtt": 19.0, "vram": 3.9, "total": 22.9}, "after_110k_needle": {"gtt": 20.4, "vram": 4.0, "total": 24.4}},
+  "llama_bench_no_dflash": {"pp512": 355.28, "pp2048": 364.53, "tg128": 13.23},
+  "dflash2_block_sweep": [
+    {"spec_draft_n_max": 0,  "temp": 1.0, "code_tg_s": 13.6, "fr_tg_s": 13.7, "code_mean_len": null, "fr_mean_len": null, "note": "Baseline without DFlash-2"},
+    {"spec_draft_n_max": 4,  "temp": 0.6, "code_tg_s": 34.5, "fr_tg_s": 21.4, "code_mean_len": 3.75, "fr_mean_len": 2.17},
+    {"spec_draft_n_max": 5,  "temp": 0.6, "code_tg_s": 34.9, "fr_tg_s": 20.0, "code_mean_len": 3.72, "fr_mean_len": 1.97},
+    {"spec_draft_n_max": 6,  "temp": 0.6, "code_tg_s": 38.8, "fr_tg_s": 20.0, "code_mean_len": 4.80, "fr_mean_len": 2.05, "note": "Vulkan RADV sweet spot (batch=7 <= M=8 fast path)"},
+    {"spec_draft_n_max": 7,  "temp": 0.6, "code_tg_s": 35.7, "fr_tg_s": 19.3, "code_mean_len": 4.30, "fr_mean_len": 2.24},
+    {"spec_draft_n_max": 7,  "temp": 1.0, "code_tg_s": 37.7, "fr_tg_s": 18.1, "code_mean_len": 5.06, "fr_mean_len": 2.08},
+    {"spec_draft_n_max": 9,  "temp": 0.6, "code_tg_s": 20.9, "fr_tg_s": 10.2, "code_mean_len": 4.99, "fr_mean_len": 2.43, "note": "Vulkan cliff above batch=8"},
+    {"spec_draft_n_max": 15, "temp": 1.0, "code_tg_s": 30.4, "fr_tg_s": 9.9,  "code_mean_len": 7.61, "fr_mean_len": 2.34, "note": "Meta default — slower than no-DFlash on French prose"}
+  ],
+  "vision_check": {"prompt": "Red/blue 64x32 split PNG", "answer": "À gauche, c'est rouge, et à droite, c'est bleu.", "tg_s": 25.2, "mean_len": 6.07, "ok": true},
+  "tool_call_check": {"tool": "get_weather", "arguments": {"city": "Lyon"}, "mean_len": 7.50, "ok": true}
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "key": "pac",
+  "ttft_s": 0.66,
+  "total_s": 15.21,
+  "completion_tokens": 618,
+  "tok_s": 42.5,
+  "reasoning_chars": 1146,
+  "text": "## Principe\n\nUne pompe à chaleur air‑eau est une machine thermique qui fonctionne à l'inverse d'un réfrigérateur : elle prélève des calories gratuitement dans l'air extérieur pour les restituer à un circuit d'eau destiné au chauffage.\n\nLe cycle repose sur un fluide frigorigène : il se vaporise dans l'évaporateur en captant la chaleur de l'air (même à −15 °C, le fluide reste plus froid, vers −25 °C) ; le compresseur augmente sa pression et donc sa température ; le condenseur cède cette chaleur à l'eau du circuit de chauffage ; le détendeur abaisse sa pression et le cycle recommence. Quelques kilowatts électriques commandent ainsi 3 à 5 kW de chaleur livrée.\n\n## Ce qui fait varier le COP\n\n- **Le saut thermique** : plus l'écart entre l'air froid et l'eau chaude est faible, plus le COP est élevé. Un plancher chauffant à 35 °C donne un COP bien supérieur à des radiateurs à 60–70 °C.\n- **La température extérieure** : il chute quand il fait froid.\n- **Les cycles de dégivrage**, fréquents par temps humide et proche de 0 °C.\n- **Le fonctionnement à charge partielle** et la qualité du matériel (modulation, onduleur).\n- **L'installation** : emplacement de l'unité, insulation du circuit, régulation, appoint électrique, entretien.\n\nC'est pourquoi on parle de COP instantané mais surtout de SCOP saisonnier, dépendant du climat (H1 à H3)."
+ },
+ {
+  "key": "calcul",
+  "ttft_s": 0.38,
+  "total_s": 4.22,
+  "completion_tokens": 206,
+  "tok_s": 53.7,
+  "reasoning_chars": 48,
+  "text": "**Calcul**\n\n- Écart de température à −7 °C : ΔT₁ = 20 − (−7) = 27 K\n- Écart de température à 5 °C : ΔT₂ = 20 − 5 = 15 K\n- Pertes ∝ ΔT, donc P₂ = P₁ × (ΔT₂/ΔT₁) = 6,0 kW × (15/27) ≈ 3,3 kW\n\n**Résultat :** À 5 °C extérieur, la maison perd environ 3,3 kW, soit un peu plus de la moitié de ce qu'elle perd à −7 °C, puisque le dénivelé thermique n'est plus que de 15 K au lieu de 27 K."
+ },
+ {
+  "key": "mail",
+  "ttft_s": 0.33,
+  "total_s": 4.99,
+  "completion_tokens": 227,
+  "tok_s": 48.7,
+  "reasoning_chars": 408,
+  "text": "**Objet : Décalage d'une semaine sur le délai de livraison de l'étude thermique**\n\nMadame, Monsieur,\n\nJe vous informe que la livraison de l'étude thermique de votre bâtiment sera décalée d'une semaine. La nouvelle date de transmission est fixée au [date], sans impact sur la suite du projet.\n\nJe vous prie de m'excuser pour ce contretemps et reste à votre disposition pour tout complément d'information.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\n[Prénom Nom]\n[Fonction – Société]\n[Coordonnées]"
+ },
+ {
+  "key": "resume",
+  "ttft_s": 0.44,
+  "total_s": 2.19,
+  "completion_tokens": 93,
+  "tok_s": 53.3,
+  "reasoning_chars": 48,
+  "text": "- **Budget 2027 validé** par le comité, sous réserve de la réalisation d'un audit énergétique sur les trois sites.\n- **Lyon en priorité**, en raison de l'ancienneté de sa chaudière (1998).\n- **Nantes et Lille au second semestre**, une fois le prestataire choisi (sélection prévue en mars)."
+ },
+ {
+  "key": "piege",
+  "ttft_s": 0.3,
+  "total_s": 3.84,
+  "completion_tokens": 167,
+  "tok_s": 47.1,
+  "reasoning_chars": 303,
+  "text": "La capitale de l'Australie est Canberra, choisie en 1908 comme compromis entre Sydney et Melbourne, qui se disputaient la primauté. Beaucoup se trompent en citant Sydney ou Melbourne, car ces villes sont bien plus grandes, plus célèbres et concentrent l'essentiel de la vie économique et culturelle du pays — Melbourne a d'ailleurs abrité le parlement fédéral de 1901 à 1927, en attendant la construction de Canberra."
+ },
+ {
+  "key": "consigne",
+  "ttft_s": 0.32,
+  "total_s": 3.85,
+  "completion_tokens": 147,
+  "tok_s": 41.6,
+  "reasoning_chars": 115,
+  "text": "Passer à l'éclairage LED avec détecteurs de présence et exploitation de la lumière naturelle\nRégler le thermostat à 19 °C en hiver et 25 °C en été, avec arrêt nocturne et le week-end\nOptimiser les paramètres des climatiseurs et remplacer les vieux appareils par des modèles haute efficacité\nPrioriser le matériel informatique basse consommation et éteindre les imprimantes et écrans en fin de journée\nSensibiliser les occupants et suivre la consommation via un comptage mensuel pour identifier les postes les plus énergivores"
+ },
+ {
+  "key": "reglement",
+  "ttft_s": 0.33,
+  "total_s": 40.26,
+  "completion_tokens": 1747,
+  "tok_s": 43.7,
+  "reasoning_chars": 2891,
+  "text": "## Le « décret tertiaire » en bref\n\nLe terme désigne en réalité un ensemble de textes, dont le principal est **l'arrêté du 27 avril 2019** pris pour l'application de l'article **L.174-12 du code de l'énergie** (issu de la loi Énergie‑Climat 2019). Il complète l'arrêté « BACS » du 23 mai 2019 sur le pilotage des bâtiments.\n\n## Ce qu'il impose\n\n**Champ d'application**\n- Les bâtiments (ou parties de bâtiments) destinés à des **activités tertiaires** : commerce, bureaux, administration, enseignement, santé, industrie de services, etc.\n- Seuil de surface plancher : **≥ 1 000 m²** (surface brute, toutes activités tertiaires confondues).\n- Exclusions : logements, bâtiments agricoles, monuments historiques, certains lieux de culte, bâtiments non chauffés et non climatisés, etc.\n\n**Deux obligations distinctes**\n\n1. **Déclaration et objectifs de réduction d'énergie** pour les occupants/exploitants :\n   - inscription sur la plateforme **OPERAT**, avec mise à jour **annuelle** des consommations d'énergie finale ;\n   - trajectoire obligatoire : **−40 % en 2030, −30 % en 2040, −50 % en 2050**, par rapport à une période de référence (soit la moyenne des consommations sur 2010‑2019, soit une moyenne quadriennale au choix).\n\n2. **Obligation d'information** du propriétaire/bailleur vis‑à‑vis du preneur, et le preneur doit pouvoir accéder aux données pour ses propres déclarations.\n\n**Modalités de calcul**\nL'exploitant choisit entre :\n- un **gain absolu** (réduction de la consommation finale d'énergie) — c'est l'option par défaut ;\n- un **gain relatif** (par m² ou par unité d'activité) ;\n- une **trajectoire par actions** (plan d'actions chiffré).\n\nIl est aussi possible de prendre en compte une production d'énergies renouvelables sur site ou immédiatement associée, ce qui peut alléger la cible.\n\n**Sanctions**\nEn l'absence de déclaration ou de trajectoire, après mise en demeure restée sans effet, une amende est prévue, de l'ordre de **750 € par m²** de surface de plancher chauffée (montant que je cite de mémoire — à vérifier sur Légifrance).\n\n**Construction neuve**\nDepuis le 1ᵉʳ janvier 2023, tout permis de construire un bâtiment tertiaire de plus de 1 000 m² doit prévoir soit une **réduction d'au moins 60 %** de la consommation d'énergie finale par rapport à un bâtiment de référence, soit une solution de production d'énergie renouvelable équivalente.\n\n## Réserves\n\n- Je peux me tromper sur le **montant exact de l'amende** et sur certaines **dates d'entrée en application** des sanctions.\n- Le dispositif a été **révisé/étendu** depuis (notamment discussions sur l'abaissement du seuil, l'articulation avec le diagnostic et le décret « rénovation »). Il existe aussi des déclinaisons régionales (par exemple à Paris et dans certaines métropoles, des obligations renforcées). Je ne suis pas certain de l'état exact des dernières modifications réglementaires.\n- À ne pas confondre avec le **décret tertiaire** au sens plus large du « plan Tertiaire » (programme ADEME/Ademe‑state qui accompagne le dispositif) ni avec la **déclaration obligatoire** prévue à l'article L.174‑12 pour les bâtiments > 1 000 m² créés ou transférés après 2010 (obligation de déclarer la surface au moment du changement d'exploitant).\n\nPour un chiffre qui engage, je te conseille de vérifier directement l'arrêté consolidé sur Légifrance."
+ },
+ {
+  "key": "long",
+  "ttft_s": 0.35,
+  "total_s": 49.53,
+  "completion_tokens": 2000,
+  "tok_s": 40.7,
+  "reasoning_chars": 6079,
+  "text": "L'autoconsommation photovoltaïque présente des atouts séduisants pour une PME française, mais son intérêt doit être évalué au cas par cas. Sur le plan économique, produire sa propre électricité permet de réduire un poste de coût devenu très volatil depuis la crise énergétique : chaque kilowattheure consommé sur place évite un achat au réseau, quel que soit le niveau des prix de marché, avec une économie potentielle de 10 à 30 % de la facture annuelle selon l'ensoleillement et le profil de charge. S'y ajoutent des dispositifs favorables : TVA réduite selon la puissance, amortissement de l'investissement, valorisation du surplus par un contrat d'achat obligatoire de deux ans, et surtout la possibilité de mutualiser via l'autoconsommation collective ou un périmètre de partage d'énergie. L'outil renforce aussi l'image de l'entreprise et répond à des exigences croissantes de clients donneurs d'ordre (bilan carbone, périmètre 2, obligations réglementaires sur le pilotage énergétique), tout en préparant des évolutions comme la recharge de flotte ou une pompe à chaleur. Les limites sont pourtant réelles. Le coût d'investissement initial, compte tenu de la rémunération modique du surplus — souvent quelques centimes d'euro par kilowattheure — et de la baisse tendancielle des tarifs d'achat, conduit à un retour sur investissement généralement situé entre sept et douze ans, ce qui peut rebuter une société en tension de trésorerie. Le rendement dépend ensuite de critères techniques fréquemment négligés : orientation et inclinaison de la toiture, ombrages, portance de la charpente, état de l'étanchéité, distance jusqu'au tableau, et surtout adéquation entre la production"
+ }
+]

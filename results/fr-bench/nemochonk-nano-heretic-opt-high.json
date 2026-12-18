@@ -1,0 +1,74 @@
+[
+ {
+  "key": "pac",
+  "ttft_s": 0.44,
+  "total_s": 32.76,
+  "completion_tokens": 1232,
+  "tok_s": 38.1,
+  "reasoning_chars": 4111,
+  "text": "Une pompe à chaleur air-eau capte les calories présentes dans l’air extérieur, même lorsqu’il fait froid, puis les restitue à un circuit d’eau destiné au chauffage ou à l’eau chaude sanitaire. Dans l’unité extérieure, un fluide frigorigène s’évapore en absorbant cette chaleur. Le compresseur en augmente la pression et la température ; le fluide cède ensuite sa chaleur à l’eau dans un échangeur, avant que la détente et la nouvelle évaporation ne permettent un cycle continu.\n\nLe COP (coefficient de performance) indique la chaleur fournie divisée par l’électricité consommée : un COP de 3 signifie que 1 kWh électrique produit 3 kWh de chaleur. Il varie surtout avec l’écart de température entre la source froide (l’air extérieur) et la source chaude (l’eau du circuit). Plus cet écart est grand, plus le compresseur travaille et plus le COP diminue.\n\nAinsi, un air extérieur doux et un plancher chauffant basse température donnent généralement un meilleur COP qu’un air très froid et des radiateurs devant être fortement chauffés. Le COP dépend aussi du dimensionnement, du fonctionnement par charges partielles, des cycles de dégivrage, de l’appoint électrique et de l’entretien. Le SCOP représente plutôt la performance moyenne sur une saison."
+ },
+ {
+  "key": "calcul",
+  "ttft_s": 0.51,
+  "total_s": 8.78,
+  "completion_tokens": 340,
+  "tok_s": 41.1,
+  "reasoning_chars": 804,
+  "text": "\\[\n\\Delta T_1=20-(-7)=27\\,^\\circ\\mathrm{C},\\qquad \\Delta T_2=20-5=15\\,^\\circ\\mathrm{C}\n\\]\n\\[\nP_2=6\\,\\mathrm{kW}\\times\\frac{15}{27}=3{,}33\\,\\mathrm{kW}\n\\]\n\nÀ 5 °C extérieur, la maison perd donc environ **3,33 kW**."
+ },
+ {
+  "key": "mail",
+  "ttft_s": 0.45,
+  "total_s": 10.46,
+  "completion_tokens": 402,
+  "tok_s": 40.2,
+  "reasoning_chars": 1565,
+  "text": "**Objet : Retard de l’étude thermique**\n\nBonjour Madame, Monsieur,\n\nJe vous informe que l’étude thermique de votre bâtiment aura un retard d’une semaine. Je vous présente mes excuses pour ce contretemps et vous remercie de votre compréhension.\n\nCordialement,  \n[Prénom Nom]"
+ },
+ {
+  "key": "resume",
+  "ttft_s": 0.54,
+  "total_s": 5.56,
+  "completion_tokens": 196,
+  "tok_s": 39.0,
+  "reasoning_chars": 624,
+  "text": "- Le comité a validé le budget 2027, sous réserve d’un audit énergétique des trois sites.\n- Lyon sera audité en priorité, sa chaudière datant de 1998.\n- Nantes et Lille suivront au second semestre, après le choix du prestataire prévu en mars."
+ },
+ {
+  "key": "piege",
+  "ttft_s": 0.41,
+  "total_s": 5.33,
+  "completion_tokens": 196,
+  "tok_s": 39.8,
+  "reasoning_chars": 701,
+  "text": "La capitale de l’Australie est Canberra. Beaucoup de gens se trompent parce que Sydney et Melbourne, les deux plus grandes villes du pays, sont beaucoup plus célèbres et attirent davantage l’attention."
+ },
+ {
+  "key": "consigne",
+  "ttft_s": 0.43,
+  "total_s": 9.87,
+  "completion_tokens": 351,
+  "tok_s": 37.2,
+  "reasoning_chars": 1189,
+  "text": "Programmer le chauffage, la ventilation et la climatisation selon les heures d’occupation, avec des consignes adaptées.\nInstaller des LED et des capteurs de présence ou de luminosité pour limiter l’éclairage.\nRemplacer les équipements vieillissants par des modèles efficaces et couper les veilles inutiles.\nAméliorer l’isolation et l’étanchéité à l’air des façades, portes et fenêtres.\nSuivre la consommation par zone avec un système de gestion technique pour détecter les gaspillages."
+ },
+ {
+  "key": "reglement",
+  "ttft_s": 0.44,
+  "total_s": 54.43,
+  "completion_tokens": 1999,
+  "tok_s": 37.0,
+  "reasoning_chars": 7591,
+  "text": "En grandes lignes, le **décret tertiaire** — décret n° 2019-771 du 23 juillet 2019 — impose aux propriétaires de **bâtiments à usage tertiaire d’au moins 1 000 m² de surface de plancher** de réduire leur **consommation d’énergie finale**, par rapport à une consommation de référence.\n\nLes objectifs sont :\n\n- **40 % de réduction en 2030** ;\n- **50 % en 2040** ;\n- **60 % en 2050**.\n\nConcrètement, cela suppose de suivre les consommations, de mettre en œuvre des actions — travaux, équipements plus performants, pilotage de la consommation, etc. — et de **déclarer annuellement les consommations et les actions sur la plateforme OPERAT**. Des ajustements sont possibles dans certaines situations, notamment en cas de changements importants d’activité.\n\nEn résumé : il s’agit d’une **obligation progressive de performance énergétique**, avec un suivi et une déclaration réguliers, et pas simplement d’une obligation de réaliser des travaux."
+ },
+ {
+  "key": "long",
+  "ttft_s": 0.46,
+  "total_s": 57.38,
+  "completion_tokens": 2000,
+  "tok_s": 35.1,
+  "reasoning_chars": 8758,
+  "text": "Pour une PME française, l’autoconsommation solaire consiste à produire de l’électricité avec des panneaux photovoltaïques sur son site et à l’utiliser directement, tout en injectant éventuellement le surplus sur le réseau. Son principal avantage est de réduire la quantité d’électricité achetée au fournisseur, donc la facture, particulièrement"
+ }
+]

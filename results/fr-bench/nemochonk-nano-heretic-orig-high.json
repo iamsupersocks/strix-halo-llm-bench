@@ -1,0 +1,74 @@
+[
+ {
+  "key": "pac",
+  "ttft_s": 0.48,
+  "total_s": 61.32,
+  "completion_tokens": 1722,
+  "tok_s": 28.3,
+  "reasoning_chars": 6146,
+  "text": "Une pompe à chaleur air-eau prélève des calories dans l’air extérieur, même lorsqu’il fait froid, puis les restitue à un circuit d’eau pour le chauffage ou l’eau chaude sanitaire. Un fluide frigorigène circule dans un cycle fermé : dans l’évaporateur, il s’évapore en absorbant la chaleur de l’air ; le compresseur en augmente la pression et la température ; dans le condenseur, il cède sa chaleur à l’eau, puis se condense. Un détendeur ramène ensuite le fluide à basse pression pour recommencer le cycle.\n\nLe COP (coefficient de performance) correspond à la chaleur fournie divisée par l’électricité consommée. Un COP de 4 signifie, à conditions définies, 4 kWh de chaleur pour 1 kWh d’électricité.\n\nIl varie surtout avec l’écart de température entre l’air extérieur et l’eau de chauffage : par temps froid et pour une eau chaude, le compresseur travaille davantage et le COP diminue. Les planchers chauffants et les radiateurs basse température favorisent donc un COP élevé. Dégivrage, humidité, débit d’air, entretien, puissance utilisée et production d’eau chaude à haute température peuvent aussi le modifier. L’isolation du logement influence surtout les besoins thermiques et la durée de fonctionnement, pas directement le COP."
+ },
+ {
+  "key": "calcul",
+  "ttft_s": 0.53,
+  "total_s": 8.27,
+  "completion_tokens": 287,
+  "tok_s": 37.1,
+  "reasoning_chars": 712,
+  "text": "\\[\nP = 6\\,\\text{kW} \\times \\frac{20-5}{20-(-7)} = 6 \\times \\frac{15}{27} \\approx 3{,}33\\,\\text{kW}\n\\]\n\nÀ 5 °C extérieur, la maison perd donc environ **3,33 kW**."
+ },
+ {
+  "key": "mail",
+  "ttft_s": 0.47,
+  "total_s": 15.7,
+  "completion_tokens": 495,
+  "tok_s": 32.5,
+  "reasoning_chars": 1904,
+  "text": "**Objet : Retard de l’étude thermique**\n\nBonjour,\n\nNous vous informons que l’étude thermique de votre bâtiment sera livrée avec une semaine de retard.\n\nNous vous prions de nous en excuser et vous remercions de votre compréhension. Nous vous communiquerons prochainement la nouvelle date de livraison.\n\nCordialement,  \n[Votre nom]"
+ },
+ {
+  "key": "resume",
+  "ttft_s": 0.55,
+  "total_s": 6.04,
+  "completion_tokens": 195,
+  "tok_s": 35.5,
+  "reasoning_chars": 606,
+  "text": "- Le comité a validé le budget 2027, sous réserve d’un audit énergétique des trois sites.\n- Lyon sera audité en priorité, en raison de sa chaudière datant de 1998.\n- Nantes et Lille suivront au second semestre, après la sélection du prestataire prévue en mars."
+ },
+ {
+  "key": "piege",
+  "ttft_s": 0.41,
+  "total_s": 8.45,
+  "completion_tokens": 235,
+  "tok_s": 29.2,
+  "reasoning_chars": 930,
+  "text": "La capitale de l’Australie est **Canberra**, et non Sydney. Beaucoup de gens se trompent parce que Sydney et Melbourne sont plus célèbres, tandis que Canberra a été choisie comme compromis entre ces deux rivales."
+ },
+ {
+  "key": "consigne",
+  "ttft_s": 0.44,
+  "total_s": 13.94,
+  "completion_tokens": 381,
+  "tok_s": 28.2,
+  "reasoning_chars": 1409,
+  "text": "Installer des LED avec détection de présence et régulation selon la lumière naturelle.\nIsoler la toiture, les murs et les menuiseries, puis calfeutrer les fuites d’air.\nProgrammer le chauffage et la climatisation par zones selon les horaires d’occupation.\nEntretenir les systèmes CVC et les piloter automatiquement en fonction des besoins réels.\nSuivre les consommations par usage et remplacer les équipements énergivores ou restés en veille."
+ },
+ {
+  "key": "reglement",
+  "ttft_s": 0.43,
+  "total_s": 68.35,
+  "completion_tokens": 2000,
+  "tok_s": 29.4,
+  "reasoning_chars": 8516,
+  "text": ""
+ },
+ {
+  "key": "long",
+  "ttft_s": 0.44,
+  "total_s": 80.04,
+  "completion_tokens": 2000,
+  "tok_s": 25.1,
+  "reasoning_chars": 8447,
+  "text": "L’autoconsommation solaire permet à une PME française de produire une partie de son électricité sur son site et de consommer directement cette production, notamment pendant les heures d’ouverture et de fonctionnement des machines. Son principal avantage est de réduire la quantité d’électricité achetée au réseau, donc la facture, tout en limitant l’exposition aux variations du prix de l’énergie. Elle peut aussi renforcer l’indépendance énergétique, valoriser un toit peu utilisé et améliorer l’empreinte carbone de l’entreprise, surtout si elle s’accompagne d’actions d’efficacité énergétique. Les surplus non consommés peuvent généralement être injectés sur le réseau et"
+ }
+]

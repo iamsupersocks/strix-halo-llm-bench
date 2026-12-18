@@ -1,0 +1,74 @@
+[
+ {
+  "key": "pac",
+  "ttft_s": 1.4,
+  "total_s": 21.63,
+  "completion_tokens": 830,
+  "tok_s": 41.0,
+  "reasoning_chars": 2321,
+  "text": "Une pompe à chaleur air-eau prélève les calories de l’air extérieur grâce à un fluide frigorigène qui s’évapore dans l’unité extérieure. Le compresseur élève ensuite la température et la pression de ce fluide. Dans l’échangeur intérieur, il cède sa chaleur à l’eau du circuit de chauffage, puis le fluide se détend et recommence le cycle. L’eau chaude alimente des radiateurs, un plancher chauffant ou, selon le modèle, de l’eau sanitaire.\n\nLe COP (coefficient de performance) correspond à la chaleur fournie divisée par l’électricité consommée. Par exemple, un COP de 4 signifie que 1 kWh électrique produit 4 kWh de chaleur. Il n’est pas constant : il diminue quand l’écart entre la température extérieure et celle de l’eau à produire augmente. Il baisse donc par temps froid et lorsque l’on souhaite de l’eau très chaude, notamment pour des radiateurs classiques. Un plancher chauffant basse température améliore généralement le rendement.\n\nLe COP varie aussi selon la puissance et la modulation de la machine, les cycles de dégivrage, l’isolation du logement, les réglages, l’entretien et l’appoint électrique. Un appareil fonctionnant par à-coups fréquents peut également être moins efficient. Le COP affiché par le fabricant correspond souvent à des conditions normalisées ; le SCOP reflète mieux les performances réelles sur une année."
+ },
+ {
+  "key": "calcul",
+  "ttft_s": 0.54,
+  "total_s": 5.49,
+  "completion_tokens": 210,
+  "tok_s": 42.4,
+  "reasoning_chars": 399,
+  "text": "Écart initial : \\(20-(-7)=27\\,^\\circ\\mathrm{C}\\) ; écart à 5 °C extérieur : \\(20-5=15\\,^\\circ\\mathrm{C}\\).\n\n\\[\nP=6\\ \\mathrm{kW}\\times\\frac{15}{27}\\approx 3{,}33\\ \\mathrm{kW}\n\\]\n\nLa puissance perdue à 5 °C extérieur est donc d’environ **3,33 kW**."
+ },
+ {
+  "key": "mail",
+  "ttft_s": 0.44,
+  "total_s": 4.93,
+  "completion_tokens": 190,
+  "tok_s": 42.3,
+  "reasoning_chars": 550,
+  "text": "**Objet : Retard de l’étude thermique**\n\nBonjour Madame, Monsieur,\n\nNous vous informons que l’étude thermique de votre bâtiment aura une semaine de retard. Nous vous prions de nous excuser pour ce contretemps et vous remercions de votre compréhension.\n\nCordialement,  \n[Votre nom]"
+ },
+ {
+  "key": "resume",
+  "ttft_s": 0.56,
+  "total_s": 5.2,
+  "completion_tokens": 201,
+  "tok_s": 43.3,
+  "reasoning_chars": 635,
+  "text": "- Le comité a validé le budget 2027, sous réserve d’un audit énergétique des trois sites.\n- Lyon sera audité en priorité, en raison d’une chaudière datant de 1998.\n- Nantes et Lille suivront au second semestre, après la sélection du prestataire prévue en mars."
+ },
+ {
+  "key": "piege",
+  "ttft_s": 0.57,
+  "total_s": 3.55,
+  "completion_tokens": 129,
+  "tok_s": 43.2,
+  "reasoning_chars": 394,
+  "text": "La capitale de l’Australie est **Canberra**. Beaucoup de gens se trompent parce qu’ils pensent à Sydney ou Melbourne, deux grandes villes plus connues internationalement, mais qui ne sont pas la capitale."
+ },
+ {
+  "key": "consigne",
+  "ttft_s": 0.47,
+  "total_s": 7.69,
+  "completion_tokens": 300,
+  "tok_s": 41.6,
+  "reasoning_chars": 1008,
+  "text": "Installer des LED avec détection de présence et extinction automatique dans les zones peu occupées.\nIsoler les locaux et régler le chauffage à 19 °C en occupation, avec réduction la nuit et le week-end.\nOptimiser la CVC par programmation horaire, entretien des filtres et récupération de chaleur.\nRemplacer les équipements informatiques et de cuisine par des modèles économes et les mettre en veille.\nInstaller des panneaux photovoltaïques pour couvrir une partie des besoins électriques diurnes."
+ },
+ {
+  "key": "reglement",
+  "ttft_s": 0.39,
+  "total_s": 33.71,
+  "completion_tokens": 1349,
+  "tok_s": 40.5,
+  "reasoning_chars": 4674,
+  "text": "Le **décret tertiaire**, aussi appelé **« éco-énergie tertiaire »**, impose surtout une **réduction progressive des consommations d’énergie** des bâtiments tertiaires.\n\nDans les grandes lignes :\n\n- **Champ d’application** : les bâtiments ou parties de bâtiments à usage tertiaire dont la **surface de plancher est supérieure à 1 000 m²**, qu’ils soient publics ou privés, neufs ou existants.\n- **Objectifs de réduction de la consommation d’énergie finale**, par rapport à une consommation de référence :\n  - **−40 % en 2030** ;\n  - **−50 % en 2040** ;\n  - **−60 % en 2050**.\n- **Moyens d’action** : travaux de rénovation, remplacement ou optimisation des équipements, systèmes de régulation, gestion de l’énergie, etc. Le décret fixe des objectifs de résultat, pas une solution technique unique.\n- **Suivi et déclaration** : les propriétaires doivent renseigner et actualiser les consommations et les actions menées sur la plateforme **OPERAT**, avec certaines modulations possibles, notamment pour le climat ou l’activité.\n\nPour l’existant, l’année de référence est en principe **2010**, mais il existe des règles particulières, notamment pour choisir une autre année. Je ne suis pas certain de tous ces cas particuliers ; le texte de référence est le **décret n° 2019-771 du 23 juillet 2019**."
+ },
+ {
+  "key": "long",
+  "ttft_s": 0.39,
+  "total_s": 52.88,
+  "completion_tokens": 2000,
+  "tok_s": 38.1,
+  "reasoning_chars": 7607,
+  "text": "L’autoconsommation solaire permet à une PME française de produire une partie de son électricité sur son site, principalement grâce à des panneaux photovoltaïques installés sur le toit, un parking ou une ombrière. Son principal avantage est de réduire la facture d’électricité en consommant directement le courant produit, tout en limitant l’achat de kilowattheures au réseau, souvent aux heures les plus chères. Elle offre aussi une protection partielle contre les variations des tarifs, améliore l’empreinte carbone de l’entreprise et valorise une image responsable auprès des clients, des salariés et des partenaires. Une installation bien dimensionnée peut en outre générer des revenus par la vente du surplus, lorsque l’autoconsommation avec injection est choisie, et mobiliser des compétences locales pour l’étude, la pose et la maintenance. Pour une PME disposant d’une consommation diurne importante, comme un atelier, une boulangerie, un centre logistique ou un bâtiment tertiaire, cette solution peut être particulièrement pertinente, car elle concilie usage immédiat de l’énergie et optimisation de l’espace disponible. Elle peut aussi s’intégrer dans une démarche plus large d’efficacité énergétique, en associant isolation, pilotage des équipements ou électrification raisonnée des usages. Le solaire devient ainsi un levier complémentaire, et non un substitut automatique à la sobriété. Ces bénéfices doivent toutefois être examinés avec prudence. L’investissement initial reste important, même si des financements ou aides peuvent exister, et le rendement dépend de l’ensoleillement, de l’orientation"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "key": "pac",
+  "ttft_s": 2.52,
+  "total_s": 31.22,
+  "completion_tokens": 1133,
+  "tok_s": 39.5,
+  "reasoning_chars": 3233,
+  "text": "Une pompe à chaleur air-eau (PAC) capte les calories de l'air extérieur, même froid, pour chauffer l'eau d'un circuit de chauffage ou de production d'eau chaude sanitaire. Elle fonctionne selon le cycle thermodynamique de Carnot inversé, en quatre étapes : compression, condensation, détente et évaporation.\n\n1. En phase d'évaporation, un fluide frigorigène, à basse pression et basse température, absorbe la chaleur de l'air extérieur grâce à un échangeur (l'évaporateur). Il se vaporise.\n2. Le compresseur aspire ce gaz et le comprime : sa température et sa pression augmentent fortement, il devient un gaz chaud.\n3. Dans le condenseur, il cède cette chaleur à l'eau du circuit de chauffage, puis se liquéfie.\n4. Une détente abaisse sa pression et sa température, avant de recommencer le cycle.\n\nLe COP (Coefficient de Performance) est le rapport entre la chaleur livrée et l'électricité consommée par le compresseur. Il varie surtout selon le différentiel de température entre l'air extérieur et l'eau à chauffer : plus l'air est froid ou l'eau chaude demandée élevée, plus le compresseur travaille et plus le COP baisse. Il dépend aussi de l'entretien, du dimensionnement, de la qualité de l'isolation et du type de fluide utilisé."
+ },
+ {
+  "key": "calcul",
+  "ttft_s": 1.13,
+  "total_s": 6.51,
+  "completion_tokens": 259,
+  "tok_s": 48.2,
+  "reasoning_chars": 383,
+  "text": "Écart initial : $20 - (-7) = 27\\ ^\\circ\\text{C}$ pour $6\\ \\text{kW}$\n\nÉcart à $5\\ ^\\circ\\text{C}$ : $20 - 5 = 15\\ ^\\circ\\text{C}$\n\nPuissance estimée : $P = 6\\ \\text{kW} \\times \\frac{15}{27} = \\frac{90}{27} \\approx 3{,}3\\ \\text{kW}$\n\nLa puissance perdue à $5\\ ^\\circ\\text{C}$ extérieur est estimée à environ $3{,}3\\ \\text{kW}$."
+ },
+ {
+  "key": "mail",
+  "ttft_s": 0.65,
+  "total_s": 6.64,
+  "completion_tokens": 161,
+  "tok_s": 26.9,
+  "reasoning_chars": 329,
+  "text": "Objet : Étude thermique de votre bâtiment – nouveau délai\n\nBonjour,\n\nJe vous informe que l'étude thermique de votre bâtiment aura une semaine de retard par rapport à la date initialement prévue.\n\nNous vous communiquerons la nouvelle date de livraison très prochainement.\n\nJe vous prie de m'excuser pour ce désagrément et vous remercie de votre compréhension.\n\nCordialement,"
+ },
+ {
+  "key": "resume",
+  "ttft_s": 0.72,
+  "total_s": 5.45,
+  "completion_tokens": 212,
+  "tok_s": 44.8,
+  "reasoning_chars": 584,
+  "text": "- Le comité a validé le budget 2027, sous réserve d'un audit énergétique des trois sites.\n- Le site de Lyon sera audité en priorité, car sa chaudière date de 1998.\n- Les sites de Nantes et de Lille suivront au second semestre, après le choix du prestataire prévu en mars."
+ },
+ {
+  "key": "piege",
+  "ttft_s": 0.58,
+  "total_s": 5.85,
+  "completion_tokens": 194,
+  "tok_s": 36.8,
+  "reasoning_chars": 567,
+  "text": "La capitale de l'Australie est Canberra, et non Sydney. Beaucoup de gens se trompent car Sydney est la plus grande ville et la plus connue du pays, tandis que Canberra, fondée en 1913 comme compromis entre Sydney et Melbourne, reste moins médiatisée."
+ },
+ {
+  "key": "consigne",
+  "ttft_s": 0.53,
+  "total_s": 8.79,
+  "completion_tokens": 170,
+  "tok_s": 20.6,
+  "reasoning_chars": 309,
+  "text": "Installer un éclairage LED avec détecteurs de présence et variateurs selon la lumière naturelle\nRemplacer les postes de travail par des ordinateurs en veille automatique et des écrans éteints hors utilisation\nIsoler le plafond et les murs et réguler le chauffage et la climatisation par zones\nPasser à des équipements de bureau basse consommation et centraliser les impressions\nMettre en place un plan de sobriété énergétique avec sensibilisation et suivi des consommations"
+ },
+ {
+  "key": "reglement",
+  "ttft_s": 0.64,
+  "total_s": 30.66,
+  "completion_tokens": 668,
+  "tok_s": 22.3,
+  "reasoning_chars": 680,
+  "text": "En France, le **décret tertiaire** (décret n° 2019-771 du 19 juillet 2019, issu de la loi ELAN) impose une obligation de réduction de la consommation d'énergie des bâtiments tertiaires.\n\nDans les grandes lignes, il concerne :\n\n### 1. Qui est concerné ?\nLes propriétaires et/ou occupants de bâtiments ou parties de bâtiments à usage tertiaire d'une surface **supérieure à 1 000 m²**.\n\nLe tertiaire comprend notamment : bureaux, commerces, hôtels, restaurants, enseignes, établissements de santé, d'enseignement, de sport, etc.\n\n*Je ne suis pas sûr à 100% de l'exhaustivité de la liste des usages, mais le seuil de 1 000 m² est bien celui en vigueur.*\n\n### 2. Quelles sont les obligations ?\n**a) Réduire les consommations d'énergie**\nIl faut atteindre des objectifs nationaux de réduction par rapport à une année de référence, généralement 2010 :\n\n* **-40 % en 2030**\n* **-50 % en 2040**\n* **-60 % en 2050**\n\nCes objectifs s'appliquent à l'ensemble du parc, pas à chaque bâtiment individuellement de manière absolue — mais chaque bâtiment doit contribuer via un plan d'action.\n\n**b) Déclarer et suivre les consommations**\nLes données doivent être déclarées chaque année sur la plateforme nationale **OPERAT** (Observatoire de la performance énergétique et environnementale de l'immobilier tertiaire).\n\n**c) Mettre en œuvre un plan d'action**\nSi les objectifs ne sont pas atteints, le propriétaire/occupant doit mettre en place des actions d'amélioration (rénovation, efficacité énergétique, etc.) et justifier de ses efforts.\n\n### 3. Ce qu'il ne faut pas confondre\nLe décret tertiaire ne concerne pas les logements (c'est le DPE / RE2020 pour le neuf et la rénovation énergétique pour l'existant) et ne s'applique pas aux bâtiments de moins de 1 000 m².\n\n> *Attention : je ne suis pas un juriste et ce n'est pas un avis juridique. Les règles évoluent régulièrement (notamment avec les récentes discussions sur la simplification et les sanctions). Pour un cas précis, vérifiez les textes en vigueur sur legifrance.gouv.fr ou l'OPERAT.*"
+ },
+ {
+  "key": "long",
+  "ttft_s": 0.52,
+  "total_s": 43.98,
+  "completion_tokens": 1175,
+  "tok_s": 27.0,
+  "reasoning_chars": 3090,
+  "text": "L'autoconsommation solaire représente pour une PME française une stratégie énergétique à la fois économique, environnementale et stratégique, mais dont l'efficacité dépend étroitement de la configuration de l'entreprise. D'un point de vue financier, l'installation de panneaux photovoltaïques sur le toit d'un entrepôt, d'un atelier ou d'un bâtiment de bureaux permet de réduire durablement la facture d'électricité, en particulier lorsque la production solaire coïncide avec les heures de forte consommation diurne, typiques des activités industrielles, logistiques ou tertiaires. En produisant une partie de son électricité sur site, l'entreprise limite son exposition aux hausses tarifaires imposées par les fournisseurs et aux fluctuations du marché de l'énergie, tout en bénéficiant, dans certains cas, d'aides publiques, de crédits d'impôt ou d'une valorisation du surplus revendu au réseau. Sur le plan environnemental et d'image, cette démarche contribue à la décarbonation des activités, à la réduction des émissions de gaz à effet de serre et à l'amélioration de la notation extra-financière, un argument de plus en plus valorisé par les clients, les partenaires et les financeurs, notamment dans le cadre des exigences de la transition écologique imposées aux donneurs d'ordre. Elle renforce également l'autonomie énergétique et peut constituer un levier de différenciation commerciale, en affichant une démarche responsable et innovante. Toutefois, les limites restent importantes. Le coût initial d'investissement peut être élevé et le retour sur investissement, souvent de cinq à dix ans, nécessite un accès au financement et une trésorerie adaptée. La production solaire est intermittente et dépendante de l'ensoleillement, ce qui crée un décalage fréquent entre production et consommation, surtout pour les PME fonctionnant le soir, la nuit ou le week-end. Sans stockage par batteries, souvent coûteux, une partie de l'électricité produite est donc perdue ou revendue à un tarif inférieur à celui d'achat. Enfin, la rentabilité dépend de la surface disponible, de l'orientation du toit, de l'ombrage et des contraintes d'urbanisme, ainsi que de la complexité administrative liée aux raccordements et aux démarches auprès des gestionnaires de réseau. L'autoconsommation solaire n'est donc pas une solution universelle : elle devient pertinente lorsqu'elle s'appuie sur une étude précise des profils de consommation, un dimensionnement adapté et, le cas échéant, des solutions complémentaires comme la gestion intelligente de l'énergie ou le stockage."
+ }
+]

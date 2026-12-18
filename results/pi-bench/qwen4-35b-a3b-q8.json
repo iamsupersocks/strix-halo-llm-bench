@@ -1,0 +1,61 @@
+{
+  "model": "Qwen4-35B-A3B Q8_0 + MTP d=2 + LoRA abliterated r2",
+  "run_id": "qwen4-q8-r1",
+  "thinking_effort": "high",
+  "passed": 4,
+  "total_tasks": 4,
+  "total_seconds": 166.5,
+  "total_tool_calls": 22,
+  "total_turns": 20,
+  "total_output_tokens": 4859,
+  "tasks": [
+    {
+      "label": "qwen4-q8-r1",
+      "task": "t1-csv",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 18.1,
+      "tool_calls": 4,
+      "turns": 4,
+      "output_tokens": 697,
+      "errors": []
+    },
+    {
+      "label": "qwen4-q8-r1",
+      "task": "t2-slug",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 35.7,
+      "tool_calls": 4,
+      "turns": 4,
+      "output_tokens": 1610,
+      "errors": []
+    },
+    {
+      "label": "qwen4-q8-r1",
+      "task": "t3-logs",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 84.2,
+      "tool_calls": 7,
+      "turns": 7,
+      "output_tokens": 1290,
+      "errors": []
+    },
+    {
+      "label": "qwen4-q8-r1",
+      "task": "t4-inventory",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 28.5,
+      "tool_calls": 7,
+      "turns": 5,
+      "output_tokens": 1262,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "model": "Meta Muse Glimmer 1.5 30B (INT4 Q4_K + DFlash-2 n=6)",
+  "run_id": "muse15-r1",
+  "thinking_effort": "high",
+  "passed": 4,
+  "total_tasks": 4,
+  "total_seconds": 372.8,
+  "total_tool_calls": 21,
+  "total_turns": 20,
+  "total_output_tokens": 7305,
+  "tasks": [
+    {
+      "label": "muse15-r1",
+      "task": "t1-csv",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 96.3,
+      "tool_calls": 5,
+      "turns": 4,
+      "output_tokens": 1102,
+      "errors": []
+    },
+    {
+      "label": "muse15-r1",
+      "task": "t2-slug",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 123.1,
+      "tool_calls": 4,
+      "turns": 5,
+      "output_tokens": 2747,
+      "errors": []
+    },
+    {
+      "label": "muse15-r1",
+      "task": "t3-logs",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 59.7,
+      "tool_calls": 4,
+      "turns": 5,
+      "output_tokens": 1175,
+      "errors": []
+    },
+    {
+      "label": "muse15-r1",
+      "task": "t4-inventory",
+      "ok": 1,
+      "tampered": 0,
+      "rc": 0,
+      "seconds": 93.7,
+      "tool_calls": 8,
+      "turns": 6,
+      "output_tokens": 2281,
+      "errors": []
+    }
+  ]
+}

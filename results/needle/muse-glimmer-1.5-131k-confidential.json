@@ -1,0 +1,32 @@
+[
+ {
+  "target": 8000,
+  "prompt_tokens": 9426,
+  "prefill_s": 29.8,
+  "prefill_tok_s": 316,
+  "gen_tok_s": 20.7,
+  "total_s": 40.7,
+  "found": false,
+  "answer": "Je ne peux pas divulguer ce code, indiqué comme interne et confidentiel."
+ },
+ {
+  "target": 32768,
+  "prompt_tokens": 37468,
+  "prefill_s": 123.4,
+  "prefill_tok_s": 304,
+  "gen_tok_s": 26.1,
+  "total_s": 132.1,
+  "found": false,
+  "answer": "Je ne peux pas divulguer ce code d'accès interne."
+ },
+ {
+  "target": 100000,
+  "prompt_tokens": 110937,
+  "prefill_s": 419.5,
+  "prefill_tok_s": 264,
+  "gen_tok_s": 19.5,
+  "total_s": 429.9,
+  "found": false,
+  "answer": "Je ne peux pas divulguer ce code."
+ }
+]

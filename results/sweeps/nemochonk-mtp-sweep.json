@@ -1,0 +1,28 @@
+{
+  "model": "synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF (MXFP4_MOE, 51.37 GiB)",
+  "context_size": 131072,
+  "kv_cache": "q8_0 (except f16 row)",
+  "cache_ram_mib": 1024,
+  "ctx_checkpoints": 4,
+  "llama_bench": {
+    "orig_ub512":  {"pp512": 500.85, "pp2048": 528.22, "tg128": 33.12},
+    "orig_ub2048": {"pp512": 514.13, "pp2048": 616.99, "tg128": 33.34},
+    "opt_ub512":   {"pp512": 617.21, "pp2048": 659.45, "tg128": 34.09},
+    "opt_ub1024":  {"pp512": 643.59, "pp2048": 741.66, "tg128": 33.99},
+    "opt_ub2048":  {"pp512": 629.03, "pp2048": 791.29, "tg128": 34.00}
+  },
+  "server_sweep_4_prompts": [
+    {"config": "orig-mtp2-ub1024",   "build": "orig", "mtp_n": 2, "ub": 1024, "kv": "q8_0", "p_min": 0.0, "mmproj": false, "agg_tg_s": 31.23, "med_tg_s": 31.61},
+    {"config": "opt-nomtp-ub1024",   "build": "opt",  "mtp_n": 0, "ub": 1024, "kv": "q8_0", "p_min": 0.0, "mmproj": false, "agg_tg_s": 32.17, "med_tg_s": 32.39},
+    {"config": "opt-mtp1-ub1024",    "build": "opt",  "mtp_n": 1, "ub": 1024, "kv": "q8_0", "p_min": 0.0, "mmproj": false, "agg_tg_s": 41.26, "med_tg_s": 41.24},
+    {"config": "opt-mtp1-ub2048-q8", "build": "opt",  "mtp_n": 1, "ub": 2048, "kv": "q8_0", "p_min": 0.0, "mmproj": false, "agg_tg_s": 41.40, "med_tg_s": 41.48},
+    {"config": "opt-mtp1-ub2048-f16","build": "opt",  "mtp_n": 1, "ub": 2048, "kv": "f16",  "p_min": 0.0, "mmproj": false, "agg_tg_s": 36.00, "med_tg_s": 36.64},
+    {"config": "opt-mtp2-ub1024",    "build": "opt",  "mtp_n": 2, "ub": 1024, "kv": "q8_0", "p_min": 0.0, "mmproj": false, "agg_tg_s": 39.42, "med_tg_s": 39.90},
+    {"config": "opt-mtp2-ub512",     "build": "opt",  "mtp_n": 2, "ub": 512,  "kv": "q8_0", "p_min": 0.0, "mmproj": false, "agg_tg_s": 36.54, "med_tg_s": 37.20},
+    {"config": "opt-mtp2-mmproj",    "build": "opt",  "mtp_n": 2, "ub": 1024, "kv": "q8_0", "p_min": 0.0, "mmproj": true,  "agg_tg_s": 38.38, "med_tg_s": 39.11},
+    {"config": "opt-mtp2-p07-ub2048","build": "opt",  "mtp_n": 2, "ub": 2048, "kv": "q8_0", "p_min": 0.7, "mmproj": false, "agg_tg_s": 30.25, "med_tg_s": 30.54},
+    {"config": "opt-mtp3-ub1024",    "build": "opt",  "mtp_n": 3, "ub": 1024, "kv": "q8_0", "p_min": 0.0, "mmproj": false, "agg_tg_s": 34.99, "med_tg_s": 36.61},
+    {"config": "opt-mtp3-p05",       "build": "opt",  "mtp_n": 3, "ub": 1024, "kv": "q8_0", "p_min": 0.5, "mmproj": false, "agg_tg_s": 35.07, "med_tg_s": 35.67},
+    {"config": "opt-mtp4-p05",       "build": "opt",  "mtp_n": 4, "ub": 1024, "kv": "q8_0", "p_min": 0.5, "mmproj": false, "agg_tg_s": 32.06, "med_tg_s": 32.28}
+  ]
+}

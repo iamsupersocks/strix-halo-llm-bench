@@ -1,0 +1,74 @@
+[
+ {
+  "key": "pac",
+  "ttft_s": 1.04,
+  "total_s": 47.52,
+  "completion_tokens": 1566,
+  "tok_s": 33.7,
+  "reasoning_chars": 5301,
+  "text": "Une pompe à chaleur air-eau capte les calories contenues dans l'air extérieur, même lorsqu'il fait froid, grâce à un échangeur appelé évaporateur. Un fluide frigorigène, dont la température de vaporisation est très basse, s'y évapore en absorbant la chaleur de l'air.\n\nUn compresseur aspire ce fluide gazeux et le comprime : sa pression et sa température augmentent fortement. Le fluide chaud passe ensuite dans un condenseur, où il cède sa chaleur au circuit d'eau de chauffage ou d'eau chaude sanitaire, puis se liquéfie. Une détente abaisse enfin sa pression et sa température avant de recommencer le cycle.\n\nSon COP (Coefficient de Performance) correspond au rapport entre la chaleur restituée et l'électricité consommée par le compresseur. Il dépend principalement de l'écart de température entre la source (air extérieur) et le circuit d'eau : plus l'air est froid et plus l'eau doit être chaude, plus le compresseur travaille et plus le COP baisse. Il est donc plus favorable avec un plancher chauffant basse température qu'avec des radiateurs haute température, et diminue en hiver. Le dimensionnement, l'entretien et l'isolation du bâtiment influencent également ses performances réelles. On distingue le COP instantané, mesuré en laboratoire, du SCOP, qui reflète les performances moyennes sur une saison de chauffe."
+ },
+ {
+  "key": "calcul",
+  "ttft_s": 0.68,
+  "total_s": 26.23,
+  "completion_tokens": 1043,
+  "tok_s": 40.8,
+  "reasoning_chars": 3225,
+  "text": "ΔT₁ = 20 °C - (-7 °C) = 27 °C\nΔT₂ = 20 °C - 5 °C = 15 °C\nP₂ = 6 kW × ΔT₂ / ΔT₁ = 6 × 15 / 27 ≈ 3,33 kW\n\nLa puissance perdue à 5 °C extérieur est d'environ 3,3 kW."
+ },
+ {
+  "key": "mail",
+  "ttft_s": 0.64,
+  "total_s": 25.13,
+  "completion_tokens": 742,
+  "tok_s": 30.3,
+  "reasoning_chars": 2813,
+  "text": "**Objet :** Étude thermique de votre bâtiment – retard d'une semaine\n\nBonjour Madame, Monsieur,\n\nJe vous informe que l'étude thermique de votre bâtiment sera livrée avec une semaine de retard par rapport à la date initialement prévue.\n\nJe vous prie de bien vouloir excuser ce désagrément et vous remercie de votre compréhension. Nous vous confirmerons prochainement la nouvelle date de livraison.\n\nCordialement,\n\n[Votre nom]\n[Votre fonction]"
+ },
+ {
+  "key": "resume",
+  "ttft_s": 0.66,
+  "total_s": 19.38,
+  "completion_tokens": 656,
+  "tok_s": 35.0,
+  "reasoning_chars": 2553,
+  "text": "- Le comité a validé le budget 2027, sous réserve d'un audit énergétique des trois sites.\n- Lyon passera en priorité, car sa chaudière date de 1998.\n- Nantes et Lille suivront au second semestre, après le choix du prestataire prévu en mars."
+ },
+ {
+  "key": "piege",
+  "ttft_s": 0.62,
+  "total_s": 29.54,
+  "completion_tokens": 833,
+  "tok_s": 28.8,
+  "reasoning_chars": 3666,
+  "text": "La capitale de l'Australie est Canberra. Beaucoup de gens pensent à tort qu'il s'agit de Sydney, car c'est la plus grande et la plus célèbre ville du pays, alors que Canberra est une ville administrative relativement discrète, fondée comme compromis entre Sydney et Melbourne."
+ },
+ {
+  "key": "consigne",
+  "ttft_s": 0.59,
+  "total_s": 40.8,
+  "completion_tokens": 904,
+  "tok_s": 22.5,
+  "reasoning_chars": 3676,
+  "text": "Installer un éclairage LED intelligent avec détecteurs de présence et variateurs de lumière naturelle.\nProgrammer le chauffage et la climatisation selon les horaires d'occupation et les saisons.\nÉteindre systématiquement les postes informatiques, écrans et imprimantes en fin de journée.\nAméliorer l'isolation des fenêtres et gérer les stores pour limiter les déperditions thermiques.\nInstaller des robinets à débit réduit et privilégier l'impression recto-verso en noir et blanc."
+ },
+ {
+  "key": "reglement",
+  "ttft_s": 0.72,
+  "total_s": 125.77,
+  "completion_tokens": 2000,
+  "tok_s": 16.0,
+  "reasoning_chars": 8549,
+  "text": ""
+ },
+ {
+  "key": "long",
+  "ttft_s": 0.76,
+  "total_s": 77.52,
+  "completion_tokens": 2000,
+  "tok_s": 26.1,
+  "reasoning_chars": 6912,
+  "text": ""
+ }
+]

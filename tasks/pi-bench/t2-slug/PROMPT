@@ -1,0 +1,1 @@
+Implement slugify in slug.py (standard library only) so that `python3 check.py` prints ALL OK. Read check.py for the exact rules, including truncation at a word boundary. Do not modify check.py.

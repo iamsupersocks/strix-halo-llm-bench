@@ -1,0 +1,67 @@
+=== PHASE 1: LLAMA-BENCH ORIG VS OPT ===
+--- ORIG (2af321339) ---
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Graphics (RADV GFX1151) (radv) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp8: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat
+ggml_vulkan: codegen: on (shaderc)
+| model                          |       size |     params | backend    | ngl | threads | n_ubatch |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | -------: | --: | --------------: | -------------------: |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |      512 |   1 |           pp512 |        500.85 ± 3.02 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |      512 |   1 |          pp2048 |        528.22 ± 3.34 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |      512 |   1 |           tg128 |         33.12 ± 0.05 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     2048 |   1 |           pp512 |        514.13 ± 1.85 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     2048 |   1 |          pp2048 |        616.99 ± 3.40 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     2048 |   1 |           tg128 |         33.34 ± 0.06 |
+
+build: 2af321339 (13463)
+Apres ORIG: avail=76.9GiB gtt=0.0GiB pwr=92W temp=57C
+--- OPT (+PR35025 +PR35102) ---
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Graphics (RADV GFX1151) (radv) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp8: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat
+ggml_vulkan: codegen: on (shaderc)
+| model                          |       size |     params | backend    | ngl | threads | n_ubatch |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | -------: | --: | --------------: | -------------------: |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |      512 |   1 |           pp512 |        617.21 ± 2.25 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |      512 |   1 |          pp2048 |        659.45 ± 0.89 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |      512 |   1 |           tg128 |         34.09 ± 0.06 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     1024 |   1 |           pp512 |        643.59 ± 4.06 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     1024 |   1 |          pp2048 |        741.66 ± 1.18 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     1024 |   1 |           tg128 |         33.99 ± 0.06 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     2048 |   1 |           pp512 |        629.03 ± 6.69 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     2048 |   1 |          pp2048 |        791.29 ± 3.03 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     2048 |   1 |           tg128 |         34.00 ± 0.02 |
+
+build: 4c80dd1ca (13466)
+Apres OPT ub sweep: avail=77.3GiB gtt=0.0GiB pwr=94W temp=64C
+--- OPT KV cache f16 vs q8_0 vs q4_0 (depth 8192) ---
+  kv=f16:
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Graphics (RADV GFX1151) (radv) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp8: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat
+ggml_vulkan: codegen: on (shaderc)
+| model                          |       size |     params | backend    | ngl | threads | n_ubatch |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | -------: | --: | --------------: | -------------------: |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     1024 |   1 |   pp512 @ d8192 |        578.15 ± 0.00 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     1024 |   1 |    tg64 @ d8192 |         31.98 ± 0.00 |
+
+build: 4c80dd1ca (13466)
+  kv=q8_0:
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Graphics (RADV GFX1151) (radv) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp8: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat
+ggml_vulkan: codegen: on (shaderc)
+| model                          |       size |     params | backend    | ngl | threads | n_ubatch | type_k | type_v |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | -------: | -----: | -----: | --: | --------------: | -------------------: |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     1024 |   q8_0 |   q8_0 |   1 |   pp512 @ d8192 |        551.19 ± 0.00 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     1024 |   q8_0 |   q8_0 |   1 |    tg64 @ d8192 |         30.79 ± 0.00 |
+
+build: 4c80dd1ca (13466)
+  kv=q4_0:
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Graphics (RADV GFX1151) (radv) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp8: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat
+ggml_vulkan: codegen: on (shaderc)
+| model                          |       size |     params | backend    | ngl | threads | n_ubatch | type_k | type_v |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | -------: | -----: | -----: | --: | --------------: | -------------------: |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     1024 |   q4_0 |   q4_0 |   1 |   pp512 @ d8192 |        559.34 ± 0.00 |
+| nemochonk ?B MXFP4 MoE         |  51.37 GiB |    98.49 B | Vulkan     |  99 |       8 |     1024 |   q4_0 |   q4_0 |   1 |    tg64 @ d8192 |         32.45 ± 0.00 |
+
+build: 4c80dd1ca (13466)
+Apres OPT kv sweep: avail=77.1GiB gtt=0.0GiB pwr=88W temp=62C
+

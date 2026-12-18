@@ -1,0 +1,32 @@
+[
+ {
+  "target": 8000,
+  "prompt_tokens": 10366,
+  "prefill_s": 12.9,
+  "prefill_tok_s": 804,
+  "gen_tok_s": 59.3,
+  "total_s": 13.1,
+  "found": true,
+  "answer": "6790-OURS-89"
+ },
+ {
+  "target": 32768,
+  "prompt_tokens": 42347,
+  "prefill_s": 56.6,
+  "prefill_tok_s": 749,
+  "gen_tok_s": 57.5,
+  "total_s": 56.8,
+  "found": true,
+  "answer": "9237-OURS-60"
+ },
+ {
+  "target": 100000,
+  "prompt_tokens": 126124,
+  "prefill_s": 207.2,
+  "prefill_tok_s": 609,
+  "gen_tok_s": 50.4,
+  "total_s": 207.8,
+  "found": true,
+  "answer": "2530-LOUTRE-12"
+ }
+]

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-label="Head-to-Head Strix Halo Benchmark: Muse Glimmer 1.5 vs Mistral 5 Nano vs Qwen4-35B-A3B">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+      .card { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+      .title { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .sub { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .ctitle { font: 700 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #f0f6fc; }
+      .csub { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #8b949e; }
+      .lbl { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #c9d1d9; }
+      .val { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #f0f6fc; }
+      .win { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #3fb950; }
+      .leg { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #e6edf3; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="439" rx="12" class="bg"/>
+  <text x="28" y="34" class="title">Strix Halo (96 GiB Unified RAM, Vulkan RADV) — 3-Model Measured Comparison</text>
+  <text x="28" y="54" class="sub">Same host, same day (2026-12-18), same 8 French tasks, same 100K+ needle test, same 4 sandboxed Pi coding tasks (all 4/4 passed)</text>
+
+  <!-- Legend -->
+  <rect x="28" y="68" width="11" height="11" rx="3" fill="#58a6ff"/>
+  <text x="45" y="78" class="leg">Muse Glimmer 1.5 (30B dense, Q4_K + DFlash-2 n=6)</text>
+  <rect x="372" y="68" width="11" height="11" rx="3" fill="#39d353"/>
+  <text x="389" y="78" class="leg">NemoChonk Nano (95B A7B, MXFP4 + MTP n=1)</text>
+  <rect x="680" y="68" width="11" height="11" rx="3" fill="#e3b341"/>
+  <text x="697" y="78" class="leg">Qwen4-35B-A3B (Q8)</text>
+
+  <!-- Quadrant 1: GPU Memory at 110K (lower is better) -->
+  <rect x="28" y="96" width="394" height="154" rx="10" class="card"/>
+  <text x="44" y="120" class="ctitle">GPU Memory at ~110K Context (GiB)</text>
+  <text x="44" y="136" class="csub">Lower = more RAM headroom on 96 GiB host (weights + vision + KV)</text>
+  <!-- max 60 GiB -> 210px -->
+  <text x="44" y="168" class="lbl">Muse 1.5</text>
+  <rect x="130" y="156" width="85" height="15" rx="4" fill="#58a6ff"/>
+  <text x="223" y="168" class="win">24.4 GiB ★</text>
+
+  <text x="44" y="198" class="lbl">Qwen4 Q8</text>
+  <rect x="130" y="186" width="168" height="15" rx="4" fill="#e3b341"/>
+  <text x="306" y="198" class="val">~48 GiB</text>
+
+  <text x="44" y="228" class="lbl">NemoChonk</text>
+  <rect x="130" y="216" width="196" height="15" rx="4" fill="#39d353"/>
+  <text x="334" y="228" class="val">~56 GiB</text>
+
+  <!-- Quadrant 2: 8-Question FR Bench (low effort) -->
+  <rect x="438" y="96" width="394" height="154" rx="10" class="card"/>
+  <text x="454" y="120" class="ctitle">8-Task French Bench — Low Effort (Median tok/s)</text>
+  <text x="454" y="136" class="csub">Wall time nearly tied (139s vs 135s vs 124s) thanks to conciseness</text>
+  <!-- max 55 tok/s -> 170px -->
+  <text x="454" y="168" class="lbl">Muse 1.5</text>
+  <rect x="540" y="156" width="114" height="15" rx="4" fill="#58a6ff"/>
+  <text x="662" y="168" class="val">36.8 t/s (139s)</text>
+
+  <text x="454" y="198" class="lbl">NemoChonk</text>
+  <rect x="540" y="186" width="131" height="15" rx="4" fill="#39d353"/>
+  <text x="679" y="198" class="val">42.3 t/s (135s)</text>
+
+  <text x="454" y="228" class="lbl">Qwen4 Q8</text>
+  <rect x="540" y="216" width="146" height="15" rx="4" fill="#e3b341"/>
+  <text x="694" y="228" class="win">47.1 t/s (124s)</text>
+
+  <!-- Quadrant 3: Long-Context Prefill at ~110K-126K -->
+  <rect x="28" y="266" width="394" height="154" rx="10" class="card"/>
+  <text x="44" y="290" class="ctitle">Long-Context Prefill at 110K–126K Tokens (tok/s)</text>
+  <text x="44" y="306" class="csub">Higher = faster ingestion of large repositories / documents</text>
+  <!-- max 650 tok/s -> 175px -->
+  <text x="44" y="338" class="lbl">Muse 1.5</text>
+  <rect x="130" y="326" width="71" height="15" rx="4" fill="#58a6ff"/>
+  <text x="209" y="338" class="val">264 t/s (420s)</text>
+
+  <text x="44" y="368" class="lbl">NemoChonk</text>
+  <rect x="130" y="356" width="110" height="15" rx="4" fill="#39d353"/>
+  <text x="248" y="368" class="val">410 t/s (268s)</text>
+
+  <text x="44" y="398" class="lbl">Qwen4 Q8</text>
+  <rect x="130" y="386" width="164" height="15" rx="4" fill="#e3b341"/>
+  <text x="302" y="398" class="win">609 t/s (207s)</text>
+
+  <!-- Quadrant 4: Pi Coding Agent Benchmark (4 tasks, high) -->
+  <rect x="438" y="266" width="394" height="154" rx="10" class="card"/>
+  <text x="454" y="290" class="ctitle">Pi Coding-Agent Bench (4 Tasks, High Effort)</text>
+  <text x="454" y="306" class="csub">All 3 scored 4/4 (0 errors) · Lower wall time = faster agent loop</text>
+  <!-- max 7 min -> 185px -->
+  <text x="454" y="338" class="lbl">Muse 1.5</text>
+  <rect x="540" y="326" width="164" height="15" rx="4" fill="#58a6ff"/>
+  <text x="712" y="338" class="val">6.2m (21 tools)</text>
+
+  <text x="454" y="368" class="lbl">NemoChonk</text>
+  <rect x="540" y="356" width="114" height="15" rx="4" fill="#39d353"/>
+  <text x="662" y="368" class="val">4.3m (25 tools)</text>
+
+  <text x="454" y="398" class="lbl">Qwen4 Q8</text>
+  <rect x="540" y="386" width="74" height="15" rx="4" fill="#e3b341"/>
+  <text x="622" y="398" class="win">2.8m (22 tools)</text>
+</svg>

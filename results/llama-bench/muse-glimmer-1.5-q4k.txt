@@ -1,0 +1,10 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon Graphics (RADV GFX1151) (radv) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 0 | fp8: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat
+ggml_vulkan: codegen: on (shaderc)
+| model                          |       size |     params | backend    | ngl | threads |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | --: | --------------: | -------------------: |
+| muse-glimmer 30B Q4_K - Small  |  14.60 GiB |    27.85 B | Vulkan     | 999 |       8 |   1 |           pp512 |        355.28 ± 0.32 |
+| muse-glimmer 30B Q4_K - Small  |  14.60 GiB |    27.85 B | Vulkan     | 999 |       8 |   1 |          pp2048 |        364.53 ± 1.08 |
+| muse-glimmer 30B Q4_K - Small  |  14.60 GiB |    27.85 B | Vulkan     | 999 |       8 |   1 |           tg128 |         13.23 ± 0.08 |
+
+build: b4db4ebf8 (13489)

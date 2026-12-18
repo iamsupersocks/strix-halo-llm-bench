@@ -1,0 +1,74 @@
+[
+ {
+  "key": "pac",
+  "ttft_s": 0.58,
+  "total_s": 18.22,
+  "completion_tokens": 759,
+  "tok_s": 43.0,
+  "reasoning_chars": 1637,
+  "text": "## Principe\n\nUne pompe à chaleur air‑eau est une machine thermique qui fonctionne en cycle inverse d'un réfrigérateur. Un fluide frigorigène s'évapore à basse température (souvent entre ‑15 et +10 °C) dans un échangeur placé à l'extérieur : il capète la chaleur « gratuite » de l'air même par temps froid. Un compresseur élève ensuite sa pression et sa température (60–80 °C). Cette chaleur est cédée au circuit d'eau via un condenseur, puis distribuée aux émetteurs (plancher chauffant, radiateurs) ou au ballon d'eau chaude. Une détende fait chuter la pression du fluide, qui recommence le cycle.\n\nLe COP (coefficient de performance) = chaleur livrée / électricité consommée, généralement de 3 à 4.\n\n## Ce qui fait varier le COP\n\n- **L'écart de température entre la source et l'émetteur** : c'est le facteur dominant. Une eau à 35 °C donne un COP bien meilleur qu'une eau à 60 °C ; le plancher chauffant est donc plus favorable aux radiateurs haute température.\n- **La température extérieure** : plus il fait froid, plus le rapport de compression est élevé et plus les cycles de dégivrage consomment d'énergie.\n- **Le fonctionnement en partie de charge** et le surdimensionnement (démarrages/arrêts fréquents).\n- **L'installation** : réglages hydrauliques, placement de l'unité extérieure, pertes de réseau, appoint électrique, entretien.\n\nC'est pourquoi on privilégie le **SCOP** (performance saisonnière) au COP instantané."
+ },
+ {
+  "key": "calcul",
+  "ttft_s": 0.4,
+  "total_s": 9.35,
+  "completion_tokens": 466,
+  "tok_s": 52.1,
+  "reasoning_chars": 176,
+  "text": "## Calcul\n\n**Loi adoptée :** la puissance perdue est proportionnelle à l'écart de température,\n\n$$P = k\\,\\Delta T$$\n\n**1) Déterminer la conductance thermique $k$ dans la situation connue :**\n\n$$\\Delta T_1 = 20\\,^\\circ\\mathrm{C} - (-7\\,^\\circ\\mathrm{C}) = 27\\ \\mathrm{K}$$\n\n$$k = \\frac{P_1}{\\Delta T_1} = \\frac{6{,}0\\ \\mathrm{kW}}{27\\ \\mathrm{K}} \\approx 0{,}222\\ \\mathrm{kW/K}$$\n\n**2) Appliquer à la nouvelle situation :**\n\n$$\\Delta T_2 = 20\\,^\\circ\\mathrm{C} - 5\\,^\\circ\\mathrm{C} = 15\\ \\mathrm{K}$$\n\n$$P_2 = k\\,\\Delta T_2 = 0{,}222\\ \\mathrm{kW/K} \\times 15\\ \\mathrm{K} \\approx 3{,}3\\ \\mathrm{kW}$$\n\n(Équivalent : $P_2 = 6{,}0 \\times \\dfrac{15}{27} = 3{,}3\\ \\mathrm{kW}$, soit une réduction d'environ 45 %.)\n\n## Résultat\n\nÀ 5 °C extérieur, la maison ne perd plus qu'environ **3,3 kW**, soit à peine plus de la moitié de la puissance nécessaire par temps de −7 °C, puisque l'écart de température chute de 27 K à 15 K."
+ },
+ {
+  "key": "mail",
+  "ttft_s": 0.36,
+  "total_s": 5.47,
+  "completion_tokens": 233,
+  "tok_s": 45.7,
+  "reasoning_chars": 441,
+  "text": "**Objet :** Étude thermique de votre bâtiment – décalage du délai de livraison\n\nMadame, Monsieur,\n\nJe vous informe que la remise de l'étude thermique de votre bâtiment sera décalée d'une semaine. La nouvelle date de livraison est fixée au [date], sous réserve de réception des éléments techniques nécessaires.\n\nJe vous prie de bien vouloir m'excuser pour ce contretemps et vous remercie de votre compréhension.\n\nJe reste à votre disposition pour tout complément d'information.\n\nCordialement,\n\n[Prénom Nom]\n[Fonction]\n[Société]\n[Téléphone / Adresse e-mail]"
+ },
+ {
+  "key": "resume",
+  "ttft_s": 0.44,
+  "total_s": 3.46,
+  "completion_tokens": 154,
+  "tok_s": 51.0,
+  "reasoning_chars": 335,
+  "text": "- **Budget 2027 validé** par le comité, à condition de réaliser un audit énergétique des trois sites.\n- **Lyon en priorité**, en raison de l'ancienneté de sa chaudière (1998).\n- **Nantes et Lille au second semestre**, une fois le prestataire choisi (sélection prévue en mars)."
+ },
+ {
+  "key": "piege",
+  "ttft_s": 0.34,
+  "total_s": 4.37,
+  "completion_tokens": 172,
+  "tok_s": 42.7,
+  "reasoning_chars": 404,
+  "text": "La capitale de l'Australie est Canberra, et non Sydney ou Melbourne. Beaucoup de gens se trompent parce que ces deux villes sont bien plus grandes, plus peuplées et plus célèbre à l'international — Canberra a en réalité été créée en 1908 comme compromis, car Sydney et Melbourne ne voulaient pas céder le titre de capitale rivale l'une à l'autre."
+ },
+ {
+  "key": "consigne",
+  "ttft_s": 0.37,
+  "total_s": 4.52,
+  "completion_tokens": 167,
+  "tok_s": 40.2,
+  "reasoning_chars": 192,
+  "text": "Installer un éclairage LED avec détecteurs de présence et capteurs de luminosité\nRégler le thermostat à 19 °C en hiver et 25 °C en été, avec arrêt du chauffage et de la climatisation hors des heures occupied\nProgrammer l'arrêt automatique des ordinateurs, imprimantes et écrans en fin de journée et le week-end\nRemplacer les simple vitrages par du double vitrage et isoler la toiture pour limiter les pertes thermiques\nAfficher la consommation en temps réel et sensibiliser les occupants via des challenges entre équipes"
+ },
+ {
+  "key": "reglement",
+  "ttft_s": 0.33,
+  "total_s": 46.7,
+  "completion_tokens": 2000,
+  "tok_s": 43.1,
+  "reasoning_chars": 7067,
+  "text": ""
+ },
+ {
+  "key": "long",
+  "ttft_s": 0.42,
+  "total_s": 45.58,
+  "completion_tokens": 2000,
+  "tok_s": 44.3,
+  "reasoning_chars": 7140,
+  "text": ""
+ }
+]
