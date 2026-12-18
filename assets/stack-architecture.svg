@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390" role="img" aria-label="Strix Halo Local LLM Full Inference and Benchmark Stack">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+      .title { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .sub { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .box { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+      .box-accent { fill: #161b22; stroke: #58a6ff; stroke-width: 1.4; }
+      .box-green { fill: #161b22; stroke: #3fb950; stroke-width: 1.4; }
+      .box-warn { fill: #161b22; stroke: #d29922; stroke-width: 1.4; }
+      .layer-lbl { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #8b949e; letter-spacing: 0.08em; }
+      .h { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #f0f6fc; }
+      .p { font: 400 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #c9d1d9; }
+      .m { font: 400 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #8b949e; }
+      .arrow { stroke: #58a6ff; stroke-width: 1.6; fill: none; marker-end: url(#ah); }
+      .arrow-g { stroke: #3fb950; stroke-width: 1.6; fill: none; marker-end: url(#ahg); }
+    </style>
+    <marker id="ah" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#58a6ff"/>
+    </marker>
+    <marker id="ahg" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3fb950"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="389" rx="12" class="bg"/>
+  <text x="28" y="32" class="title">Benchmark &amp; Inference Stack — AMD Strix Halo (Vulkan RADV)</text>
+  <text x="28" y="50" class="sub">End-to-end architecture from unified-memory silicon to reproducible evaluation harnesses</text>
+
+  <!-- Layer 1: Benchmark Harnesses (top) -->
+  <text x="28" y="76" class="layer-lbl">EVALUATION HARNESSES</text>
+  <rect x="28" y="84" width="192" height="66" rx="8" class="box"/>
+  <text x="40" y="105" class="h">1. Raw Microbench</text>
+  <text x="40" y="122" class="p">llama-bench (Vulkan)</text>
+  <text x="40" y="138" class="m">pp512 · pp2048 · tg128</text>
+
+  <rect x="232" y="84" width="192" height="66" rx="8" class="box"/>
+  <text x="244" y="105" class="h">2. French Quality Suite</text>
+  <text x="244" y="122" class="p">scripts/bench_fr.py</text>
+  <text x="244" y="138" class="m">8 prompts · SSE · low &amp; high</text>
+
+  <rect x="436" y="84" width="192" height="66" rx="8" class="box"/>
+  <text x="448" y="105" class="h">3. Long-Context Needle</text>
+  <text x="448" y="122" class="p">scripts/needle.py</text>
+  <text x="448" y="138" class="m">8K → 189K · neutral &amp; conf.</text>
+
+  <rect x="640" y="84" width="192" height="66" rx="8" class="box-green"/>
+  <text x="652" y="105" class="h">4. Pi Coding Agent</text>
+  <text x="652" y="122" class="p">Docker pibench:1.7.0</text>
+  <text x="652" y="138" class="m">4 Python tasks · read-only</text>
+
+  <!-- Arrows down to Inference Runtime -->
+  <path d="M 124 150 L 124 176" class="arrow"/>
+  <line x1="328" y1="150" x2="328" y2="176" class="arrow"/>
+  <line x1="532" y1="150" x2="532" y2="176" class="arrow"/>
+  <path d="M 736 150 L 736 163 L 584 163 L 584 176" class="arrow-g"/>
+
+  <!-- Layer 2: Inference Runtime -->
+  <text x="28" y="172" class="layer-lbl">INFERENCE SERVER &amp; GUARDRAILS</text>
+  <rect x="28" y="180" width="580" height="82" rx="8" class="box-accent"/>
+  <text x="42" y="202" class="h">llama.cpp llama-server · OpenAI-compatible HTTP API (127.0.0.1:18147)</text>
+  <text x="42" y="220" class="p">• Muse 1.5 (b4db4ebf8) : Q4_K + DFlash-2 (n=6) + Vision mmproj · 131K FP16 KV</text>
+  <text x="42" y="236" class="p">• NemoChonk (2af321339 + PR #35025/#35102) : MXFP4 + MTP (n=1) + Vision · q8_0 KV</text>
+  <text x="42" y="252" class="p">• Qwen4-35B-A3B (fac2b15) : Q8_0 + CPU Engram + MTP (n=2) + LoRA r2 + Vision</text>
+
+  <rect x="622" y="180" width="210" height="82" rx="8" class="box-warn"/>
+  <text x="636" y="202" class="h">systemd + memguard</text>
+  <text x="636" y="220" class="p">MemoryMax + OOMPolicy</text>
+  <text x="636" y="236" class="p">Stop if avail &lt; 8 GiB</text>
+  <text x="636" y="252" class="m">Protects host services</text>
+
+  <!-- Arrow down to Hardware/OS -->
+  <line x1="318" y1="262" x2="318" y2="288" class="arrow"/>
+  <line x1="727" y1="262" x2="727" y2="288" class="arrow"/>
+
+  <!-- Layer 3: OS / Driver / Silicon -->
+  <text x="28" y="284" class="layer-lbl">DRIVER, KERNEL &amp; UNIFIED MEMORY SILICON</text>
+  <rect x="28" y="292" width="400" height="78" rx="8" class="box"/>
+  <text x="42" y="314" class="h">Linux + Mesa RADV Vulkan (100% Pure Vulkan)</text>
+  <text x="42" y="332" class="p">Ubuntu 24.04.4 LTS · Linux 6.17.0-1033-oem</text>
+  <text x="42" y="348" class="p">Mesa RADV 25.2.8 · KHR_coopmat · flash-attn</text>
+  <text x="42" y="363" class="m">No ROCm mixed with Vulkan (avoids amdgpu IB deadlock)</text>
+
+  <rect x="442" y="292" width="390" height="78" rx="8" class="box"/>
+  <text x="456" y="314" class="h">AMD Ryzen AI Max+ 395 / Radeon 8060S (gfx1151)</text>
+  <text x="456" y="332" class="p">16C/32T Zen 5 · RDNA 3.5 (40 CU) · 1.8 TiB NVMe</text>
+  <text x="456" y="348" class="p">96 GiB Unified LPDDR5X (4 GiB VRAM + 92 GiB GTT)</text>
+  <text x="456" y="363" class="m">~256 GB/s nominal · ~90 GiB Linux usable</text>
+</svg>

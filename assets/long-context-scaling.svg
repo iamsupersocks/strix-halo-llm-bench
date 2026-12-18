@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" aria-label="Long-Context Prefill Scaling from 9K to 190K Tokens on Strix Halo">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+      .title { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .sub { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .axis { font: 500 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #8b949e; }
+      .val { font: 700 11px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .grid { stroke: #21262d; stroke-width: 1; stroke-dasharray: 3,3; }
+      .leg { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #e6edf3; }
+      .note { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #8b949e; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="349" rx="12" class="bg"/>
+  <text x="28" y="34" class="title">Long-Context Prefill Scaling (9K → 190K Tokens, Vulkan RADV)</text>
+  <text x="28" y="53" class="sub">Measured server-side prompt processing throughput during French needle-in-a-haystack runs</text>
+
+  <!-- Legend -->
+  <line x1="28" y1="73" x2="48" y2="73" stroke="#e3b341" stroke-width="3"/>
+  <text x="55" y="77" class="leg">Qwen4-35B-A3B Q8 (3B active)</text>
+  <line x1="285" y1="73" x2="305" y2="73" stroke="#39d353" stroke-width="3"/>
+  <text x="312" y="77" class="leg">NemoChonk Nano (6.7B active)</text>
+  <line x1="548" y1="73" x2="568" y2="73" stroke="#58a6ff" stroke-width="3"/>
+  <text x="575" y="77" class="leg">Muse Glimmer 1.5 (30B dense)</text>
+
+  <!-- Plot area: x=70..810 (740px = 0..200K => 3.7px per 1K), y=290..100 (190px = 0..900 t/s => 0.2111px per t/s) -->
+  <line x1="70" y1="290" x2="810" y2="290" stroke="#30363d" stroke-width="1"/>
+  <line x1="70" y1="247.8" x2="810" y2="247.8" class="grid"/><text x="62" y="252" text-anchor="end" class="axis">200</text>
+  <line x1="70" y1="205.6" x2="810" y2="205.6" class="grid"/><text x="62" y="210" text-anchor="end" class="axis">400</text>
+  <line x1="70" y1="163.3" x2="810" y2="163.3" class="grid"/><text x="62" y="167" text-anchor="end" class="axis">600</text>
+  <line x1="70" y1="121.1" x2="810" y2="121.1" class="grid"/><text x="62" y="125" text-anchor="end" class="axis">800</text>
+  <text x="62" y="294" text-anchor="end" class="axis">0</text>
+
+  <!-- X axis ticks: 0, 50K, 100K, 150K, 200K -->
+  <text x="70" y="308" text-anchor="middle" class="axis">0</text>
+  <line x1="255" y1="100" x2="255" y2="290" class="grid"/><text x="255" y="308" text-anchor="middle" class="axis">50K</text>
+  <line x1="440" y1="100" x2="440" y2="290" class="grid"/><text x="440" y="308" text-anchor="middle" class="axis">100K</text>
+  <line x1="625" y1="100" x2="625" y2="290" class="grid"/><text x="625" y="308" text-anchor="middle" class="axis">150K</text>
+  <line x1="810" y1="100" x2="810" y2="290" class="grid"/><text x="810" y="308" text-anchor="middle" class="axis">200K</text>
+
+  <!-- Qwen4: (10.37K, 804) -> (108.4, 120.3); (42.35K, 749) -> (226.7, 131.9); (126.12K, 609) -> (536.6, 161.4) -->
+  <polyline fill="none" stroke="#e3b341" stroke-width="2.8" points="108.4,120.3 226.7,131.9 536.6,161.4"/>
+  <circle cx="108.4" cy="120.3" r="4.5" fill="#e3b341"/>
+  <text x="108.4" y="110" text-anchor="middle" class="val" fill="#e3b341">804</text>
+  <circle cx="226.7" cy="131.9" r="4.5" fill="#e3b341"/>
+  <text x="226.7" y="121" text-anchor="middle" class="val" fill="#e3b341">749</text>
+  <circle cx="536.6" cy="161.4" r="4.5" fill="#e3b341"/>
+  <text x="546" y="154" class="val" fill="#e3b341">609 t/s (126K)</text>
+
+  <!-- NemoChonk: (9.18K, 519) -> (104.0, 180.4); (37.01K, 485) -> (206.9, 187.6); (109.95K, 410) -> (476.8, 203.4); (189.64K, 351) -> (771.7, 215.9) -->
+  <polyline fill="none" stroke="#39d353" stroke-width="2.8" points="104.0,180.4 206.9,187.6 476.8,203.4 771.7,215.9"/>
+  <circle cx="104.0" cy="180.4" r="4.5" fill="#39d353"/>
+  <text x="104.0" y="170" text-anchor="middle" class="val" fill="#39d353">519</text>
+  <circle cx="206.9" cy="187.6" r="4.5" fill="#39d353"/>
+  <text x="206.9" y="177" text-anchor="middle" class="val" fill="#39d353">485</text>
+  <circle cx="476.8" cy="203.4" r="4.5" fill="#39d353"/>
+  <text x="476.8" y="193" text-anchor="middle" class="val" fill="#39d353">410</text>
+  <circle cx="771.7" cy="215.9" r="4.5" fill="#39d353"/>
+  <text x="760" y="204" text-anchor="end" class="val" fill="#39d353">351 t/s (190K*)</text>
+
+  <!-- Muse 1.5: (9.43K, 316) -> (104.9, 223.3); (37.47K, 304) -> (208.6, 225.8); (72.97K, 274) -> (340.0, 232.2); (110.94K, 264) -> (480.5, 234.3) -->
+  <polyline fill="none" stroke="#58a6ff" stroke-width="2.8" points="104.9,223.3 208.6,225.8 340.0,232.2 480.5,234.3"/>
+  <circle cx="104.9" cy="223.3" r="4.5" fill="#58a6ff"/>
+  <text x="104.9" y="242" text-anchor="middle" class="val" fill="#58a6ff">316</text>
+  <circle cx="208.6" cy="225.8" r="4.5" fill="#58a6ff"/>
+  <text x="208.6" y="245" text-anchor="middle" class="val" fill="#58a6ff">304</text>
+  <circle cx="340.0" cy="232.2" r="4.5" fill="#58a6ff"/>
+  <text x="340.0" y="252" text-anchor="middle" class="val" fill="#58a6ff">274</text>
+  <circle cx="480.5" cy="234.3" r="4.5" fill="#58a6ff"/>
+  <text x="490" y="238" class="val" fill="#58a6ff">264 t/s (111K)</text>
+
+  <text x="28" y="334" class="note">Muse 1.5 retains 84% of its 9K prefill speed at 111K tokens thanks to 39/52 local SWA-2048 layers. *NemoChonk 190K run had vision disabled.</text>
+</svg>

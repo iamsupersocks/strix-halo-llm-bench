@@ -1,0 +1,25 @@
+name: Validate Benchmarks & Assets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Python and Bash scripts syntax
+        run: |
+          python3 -m py_compile scripts/bench_fr.py scripts/needle.py scripts/sweep_muse_dflash.py scripts/summarize.py
+          bash -n scripts/run_pi_bench.sh
+          bash -n deploy/memguard.sh
+
+      - name: Verify JSON results, SVG charts and summary assertions
+        run: python3 scripts/summarize.py --check
